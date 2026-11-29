@@ -4,6 +4,12 @@ A minimal, single-file vertical platformer. The floor is lava, and it is rising.
 
 **Play:** open `index.html` in a browser (no build step, no dependencies).
 
+## Versions
+- **Classic** (`/`): momentum-based movement. Wall hits in mid-air bounce you back at full speed.
+- **Tight** (`/tight/`): instant response with no sliding or drifting. Wall hits are a small rebound with no speed boost. High scores are tracked separately.
+
+Switch between them from the main menu.
+
 ## Controls
 | Action | Keys |
 | --- | --- |

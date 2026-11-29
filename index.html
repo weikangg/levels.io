@@ -76,6 +76,7 @@ kbd{font:inherit;font-size:1.25cqh;padding:.2cqh .8cqh;border-radius:.6cqh;borde
 .tb{pointer-events:auto;width:10cqh;height:10cqh;border-radius:50%;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:var(--ink);font-size:2.6cqh;display:grid;place-items:center;transition:transform .08s,background .08s;touch-action:none}
 .tb.down{transform:scale(.92);background:rgba(255,255,255,.2)}
 .tb.jump{width:12cqh;height:12cqh;font-size:1.6cqh;font-weight:700;letter-spacing:.14em}
+.ver{margin-top:2.4cqh;font-size:1.4cqh;color:var(--muted);display:flex;gap:1cqh;justify-content:center}.ver a{color:var(--muted);text-decoration:none;padding:.3cqh 1.2cqh;border-radius:99px;border:1px solid transparent}.ver a:hover{color:var(--ink)}.ver a.cur{color:var(--ink);border-color:var(--line)}
 </style>
 </head>
 <body>
@@ -108,6 +109,7 @@ kbd{font:inherit;font-size:1.25cqh;padding:.2cqh .8cqh;border-radius:.6cqh;borde
     <button class="btn" id="bPlay">Play</button>
     <div class="keys"><span><kbd>&larr;</kbd><kbd>&rarr;</kbd>move</span><span><kbd>Space</kbd>jump</span><span><kbd>P</kbd>pause</span><span><kbd>M</kbd>sound</span></div>
     <div class="bestline" id="menuBest"></div>
+    <div class="ver"><a class="cur" href="/">Classic</a><a href="/tight/">Tight</a></div>
   </div></div>
 
   <div class="screen" id="sPause"><div class="card">
