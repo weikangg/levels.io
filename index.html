@@ -254,11 +254,11 @@ function step(){
  /* horizontal */
  const dir=(K.right?1:0)-(K.left?1:0);
  if(dir){
-  // gentle start: acceleration ramps up as you gain speed, so taps make small adjustments
-  if(p.ground&&Math.sign(p.vx)===-dir)p.vx*=.86;
+  // tight but not twitchy: snappy turn-around, acceleration ramps so taps stay small
+  if(p.ground&&Math.sign(p.vx)===-dir)p.vx*=.45;
   const ramp=.5+.5*Math.min(1,Math.abs(p.vx)/5);
-  p.vx+=(p.ground?.44:.28)*ramp*dir;p.face=dir;}
- else p.vx*=p.ground?.86:.99;
+  p.vx+=(p.ground?.5:.34)*ramp*dir;p.face=dir;}
+ else p.vx*=p.ground?.7:.985; // stop quickly on the ground; keep air momentum for wall bounces
  if(Math.abs(p.vx)<.05)p.vx=0;
  p.vx=Math.max(-10,Math.min(10,p.vx));
  /* jump */
