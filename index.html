@@ -253,8 +253,12 @@ function step(){
  const p=S.p,c=S.c;S.t++;
  /* horizontal */
  const dir=(K.right?1:0)-(K.left?1:0);
- if(dir){if(p.ground&&Math.sign(p.vx)===-dir)p.vx*=.72;p.vx+=(p.ground?.62:.45)*dir;p.face=dir;}
- else p.vx*=p.ground?.8:.99;
+ if(dir){
+  // gentle start: acceleration ramps up as you gain speed, so taps make small adjustments
+  if(p.ground&&Math.sign(p.vx)===-dir)p.vx*=.86;
+  const ramp=.5+.5*Math.min(1,Math.abs(p.vx)/5);
+  p.vx+=(p.ground?.44:.28)*ramp*dir;p.face=dir;}
+ else p.vx*=p.ground?.86:.99;
  if(Math.abs(p.vx)<.05)p.vx=0;
  p.vx=Math.max(-10,Math.min(10,p.vx));
  /* jump */
