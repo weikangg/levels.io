@@ -28,3 +28,6 @@ Touch controls appear automatically on phones and tablets.
 - Every 100 floors you enter a new colour zone.
 
 Score = floor × 10 + combo points. Your best score is saved locally.
+
+## Orb (`/orb/`)
+A separate minimalist level game: you are a ball, reach the ring. Ten single-screen levels with moving platforms and spikes. Controls are deliberately slow and rigid: constant walking speed with no acceleration or sliding, and a fixed jump arc. `R` restarts the level.
